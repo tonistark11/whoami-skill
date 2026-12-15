@@ -1,0 +1,7 @@
+/config.json
+/.obsidian/
+/Whoami/
+.env*
+*.local.json
+__pycache__/
+.DS_Store

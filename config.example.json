@@ -1,0 +1,4 @@
+{
+  "vault": "/absolute/path/to/obsidian-vault",
+  "obsidian_bridge": "/absolute/path/to/obsidian-bridge.py"
+}
